@@ -1,0 +1,19 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+
+# AI Agent Workflow
+Ai Agent Work.json
